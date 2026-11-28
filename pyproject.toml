@@ -37,7 +37,7 @@ test = [
   "pytest-subprocess==1.6.0",
   "pytest-localserver==0.10.0.post0",
   "ruff==0.17.5",
-  "cmake==4.4.4",
+  "cmake==4.4.5",
   "ninja==1.13.2",
   "setuptools==84.2.1",
   "wheel==0.48.0"
